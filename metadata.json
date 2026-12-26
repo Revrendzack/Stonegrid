@@ -1,0 +1,6 @@
+{
+  "name": "Stonegrid",
+  "description": "Modular 2D & 3D D&D dungeon block map creator with Google Drive STL import, custom printable base generation, first-person exploration, printed inventory tracking, and combined STL export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

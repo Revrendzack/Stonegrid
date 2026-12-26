@@ -1,0 +1,14 @@
+services:
+  stonegrid:
+    build: .
+    container_name: stonegrid
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATA_DIR=/data
+    volumes:
+      # On Unraid, point this to /mnt/user/appdata/stonegrid:/data
+      - ./data:/data

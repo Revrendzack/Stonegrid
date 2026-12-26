@@ -9,6 +9,8 @@ services:
       - NODE_ENV=production
       - PORT=3000
       - DATA_DIR=/data
+      - REQUIRE_AUTH=false
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
     volumes:
-      # On Unraid, point this to /mnt/user/appdata/stonegrid:/data
+      # On Unraid, point this to /mnt/user/appdata/stonegrid/data:/data
       - ./data:/data
